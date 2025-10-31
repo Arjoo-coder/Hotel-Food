@@ -1,0 +1,5 @@
+101 Single 0  0 1200
+102 Double 0  0 2000
+103 Deluxe 0  0 3000
+104 Suite 0  0 4500
+105 Luxury 0  0 6000
